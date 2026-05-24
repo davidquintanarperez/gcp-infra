@@ -1,0 +1,12 @@
+{
+  "role_id": "dataprocBatchOperator",
+  "title": "Dataproc Batch Operator",
+  "description": "Minimum permissions for submitting and monitoring Dataproc Serverless batch jobs",
+  "stage": "GA",
+  "permissions": [
+    "dataproc.batches.create",
+    "dataproc.batches.get",
+    "dataproc.batches.list",
+    "dataproc.batches.cancel"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "role_id": "workflowExecutor",
+  "title": "Workflow Executor",
+  "description": "Minimum permissions for a Workflow to invoke Cloud Functions and manage executions",
+  "stage": "GA",
+  "permissions": [
+    "cloudfunctions.functions.invoke",
+    "run.routes.invoke",
+    "run.jobs.run"
+  ]
+}

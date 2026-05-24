@@ -1,0 +1,12 @@
+{
+  "role_id": "storageWriterSpecific",
+  "title": "Storage Writer Specific",
+  "description": "Minimum permissions to write objects to a specific bucket",
+  "stage": "GA",
+  "permissions": [
+    "storage.objects.create",
+    "storage.objects.delete",
+    "storage.objects.get",
+    "storage.objects.list"
+  ]
+}

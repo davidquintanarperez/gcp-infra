@@ -1,0 +1,13 @@
+{
+  "role_id": "firestoreReadWrite",
+  "title": "Firestore Read Write",
+  "description": "Minimum permissions to read and write Firestore documents",
+  "stage": "GA",
+  "permissions": [
+    "datastore.entities.create",
+    "datastore.entities.get",
+    "datastore.entities.list",
+    "datastore.entities.update",
+    "datastore.entities.delete"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "role_id": "kmsEncrypterDecrypter",
+  "title": "KMS Encrypter Decrypter",
+  "description": "Minimum permissions to encrypt and decrypt using a specific KMS key",
+  "stage": "GA",
+  "permissions": [
+    "cloudkms.cryptoKeyVersions.useToEncrypt",
+    "cloudkms.cryptoKeyVersions.useToDecrypt"
+  ]
+}

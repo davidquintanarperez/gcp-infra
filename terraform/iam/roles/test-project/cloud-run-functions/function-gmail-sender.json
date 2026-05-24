@@ -1,0 +1,10 @@
+{
+  "role_id": "functionGmailSender",
+  "title": "Function Gmail Sender",
+  "description": "Minimum permissions for a Cloud Function that sends emails via Gmail API",
+  "stage": "GA",
+  "permissions": [
+    "iam.serviceAccounts.signBlob",
+    "iam.serviceAccounts.getAccessToken"
+  ]
+}

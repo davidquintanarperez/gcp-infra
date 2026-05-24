@@ -1,0 +1,11 @@
+{
+  "role_id": "schedulerInvokeWorkflow",
+  "title": "Scheduler Invoke Workflow",
+  "description": "Minimum permissions for Cloud Scheduler to invoke a specific Workflow",
+  "stage": "GA",
+  "permissions": [
+    "workflows.executions.create",
+    "workflows.executions.get",
+    "iam.serviceAccounts.actAs"
+  ]
+}

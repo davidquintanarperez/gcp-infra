@@ -1,0 +1,10 @@
+{
+  "role_id": "storageReaderSpecific",
+  "title": "Storage Reader Specific",
+  "description": "Minimum permissions to read objects from a specific bucket",
+  "stage": "GA",
+  "permissions": [
+    "storage.objects.get",
+    "storage.objects.list"
+  ]
+}
